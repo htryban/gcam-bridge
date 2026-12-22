@@ -36,8 +36,8 @@ There are two modules, and you need both for everything to work.
 
 1. Install BSG's APK.
 2. Build and flash `zygisk/GCamBridge-zygisk.zip` in your root manager.
-3. Build and install `module/build/GCamBridge.apk`, then enable it in LSPosed for **Google Play services only**. Don't
-   tick the camera port: its video mode crashes when LSPosed is loaded in the app.
+3. Build and install `module/build/GCamBridge.apk`, then enable it in LSPosed. Its scope is fixed to Google
+   Play services: the camera port must not be added, because its video mode crashes when LSPosed is loaded in the app.
 4. Reboot. If the watch still can't find the camera, reinstall BSG's APK over itself so Play services reads it again.
 
 ## Build
