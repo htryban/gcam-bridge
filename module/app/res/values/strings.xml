@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GCam Bridge (watch)</string>
+    <string name="description">Connects the Pixel Watch camera remote to BSG\'s Google Camera port. Scope: Google Play services ONLY. Do not tick the camera port, or its video mode crashes.</string>
+</resources>

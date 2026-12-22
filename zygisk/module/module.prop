@@ -1,0 +1,6 @@
+id=gcam_bridge
+name=GCam Bridge (camera)
+version=0.5
+versionCode=5
+author=trydent
+description=Lets BSG's Google Camera port pass its own signature check on Motorola foldables (fixes black photos and Portrait), keeps the port off the internet, and follows the fold state with the selfie camera on the razr fold 2026. Needs Zygisk. The watch half is the LSPosed module of the same name, for Google Play services only.

@@ -1,0 +1,17 @@
+# Only the source is published: ignore everything, then list what belongs here.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/module/
+!/zygisk/
+!/tools/
+/tools/*
+!/tools/pinch/
+/tools/pinch/*.dex
+/module/build/
+/zygisk/out/
+/zygisk/*.zip
+/zygisk/*.o
+/zygisk/*.so
+/zygisk/module/zygisk/
