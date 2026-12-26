@@ -6,6 +6,9 @@
 !/module/
 !/zygisk/
 !/tools/
+!/docs/
+/docs/*
+!/docs/icon.png
 /tools/*
 !/tools/pinch/
 /tools/pinch/*.dex

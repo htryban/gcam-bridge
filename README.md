@@ -1,3 +1,5 @@
+<img src="docs/icon.png" width="128" alt="GCam Bridge icon">
+
 # GCam Bridge
 
 Makes [BSG's Google Camera port](https://www.celsoazevedo.com/files/android/google-camera/dev-bsg/) work properly on a
@@ -73,7 +75,7 @@ source under the same license.
 
 The third-party files listed under Credits keep their own licenses.
 
-### Name
+### Name and icon
 
-The license covers the code, not the GCam Bridge name. If you publish a modified version, give it a different name and
-module IDs so it isn't mistaken for this one.
+The license covers the code, not the GCam Bridge name or its icon. If you publish a modified version, give it a different
+name, icon and module IDs so it isn't mistaken for this one.
